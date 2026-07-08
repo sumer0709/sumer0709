@@ -20,7 +20,7 @@ Passionate about building scalable backend systems and solving real-world engine
 
 <p align="center">
 
-<a href="www.linkedin.com/in/sumer-chandra-rath">
+<a href="https://www.linkedin.com/in/sumer-chandra-rath/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
