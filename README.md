@@ -68,7 +68,90 @@ public class Sumer {
     }
 }
 ```
+---
+# 🚀 Featured Projects
 
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+<h2>🚦 Anti Pollution Routes</h2>
+
+Production-ready backend that recommends the **cleanest travel routes** using real-time AQI, weather, traffic, historical pollution data, and predictive analysis.
+
+> Intelligent route optimization with background processing and pollution forecasting.
+
+**Tech Stack:**  
+`Node.js` `Express.js` `MongoDB` `Redis` `PostgreSQL` `Docker`
+
+<br>
+
+<a href="https://github.com/sumer0709/Anti-Pollution-Routes">
+View Repository →
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h2>🌐 Social Media Backend</h2>
+
+A scalable **microservices-based backend** featuring authentication, API communication, and modular services designed for production-ready applications.
+
+> Distributed architecture with scalable backend services.
+
+**Tech Stack:**  
+`Node.js` `Express.js` `MongoDB` `Redis` `Docker`
+
+<br>
+
+<a href="https://github.com/sumer0709/social-media-microservices">
+View Repository →
+</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+<h2>💬 ConnextReal</h2>
+
+Real-time chat application with secure authentication, user management, and instant messaging powered by Stream API.
+
+> Real-time communication with scalable backend integration.
+
+**Tech Stack:**  
+`Node.js` `Express.js` `MongoDB` `Stream API`
+
+<br>
+
+<a href="https://github.com/sumer0709/ConnextReal">
+View Repository →
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h2>🤖 Coming Soon...</h2>
+
+Building a flagship backend/AI project focused on solving real-world engineering problems.
+
+> Stay tuned 🚀
+
+**Planned Stack:**  
+`Python` `FastAPI` `LLMs` `Vector DB` `Docker`
+
+</td>
+
+</tr>
+
+</table>
+---
 ---
 
 # 💻 Tech Stack
@@ -118,8 +201,6 @@ public class Sumer {
 # 🎯 Current Focus
 
 ```text
-🚦 Building Anti Pollution Routes
-
 ⚡ Scalable Backend Architecture
 
 🐳 Docker Deployment
@@ -128,16 +209,6 @@ public class Sumer {
 
 🏗 Backend Engineering Best Practices
 ```
-
----
-
-# 🚀 Featured Projects
-
-| Project | Description |
-|----------|-------------|
-| 🚦 **Anti Pollution Routes** | Intelligent backend that recommends cleaner routes using AQI, weather, traffic, historical pollution data and predictive analysis. |
-| 🌐 **Social Media Backend** | Backend built using a microservices architecture with scalable service communication. |
-| 💬 **Chat Application** | Real-time chat application powered by Stream API. |
 
 ---
 
@@ -171,7 +242,7 @@ public class Sumer {
 ---
 
 <h3 align="center">
-⭐ Thanks for visiting my profile! ⭐
+⭐ Trying to be better... ⭐
 </h3>
 
 <p align="center">
