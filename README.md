@@ -1,7 +1,7 @@
 <!-- Banner -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F2027,50:203A43,100:2C5364&text=Sumer%20Rath&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=34&duration=1&pause=999999&color=58A6FF&center=true&vCenter=true&repeat=false&width=450&lines=%3E+Sumer+Chandra+Rath_"/>
 </p>
 
 <!-- Typing Animation -->
@@ -151,7 +151,7 @@ Building a flagship backend/AI project focused on solving real-world engineering
 </tr>
 
 </table>
----
+
 ---
 
 # 💻 Tech Stack
@@ -237,7 +237,7 @@ Building a flagship backend/AI project focused on solving real-world engineering
 
 # 💡 Favorite Quote
 
-> *"First make it work, then make it right, then make it fast."* — Kent Beck
+> *"Trying to be better."* — Peter Parker
 
 ---
 
@@ -245,6 +245,3 @@ Building a flagship backend/AI project focused on solving real-world engineering
 ⭐ Trying to be better... ⭐
 </h3>
 
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0F2027,50:203A43,100:2C5364"/>
-</p>
